@@ -24,8 +24,8 @@ using namespace metal;
 #define SEAM_FADE_DEG 30.0      // the corrections fade out between the band edge and this distance from the seam
 #define GAIN_SIGMA_DEG 15.0     // smoothing of the gain along the seam
 #define GAIN_PRIOR 64.0         // pulls entries with few usable samples towards the global gain
-#define DEPTH_STEPS 13          // candidate stitch distances, evenly spaced in 1 / distance ...
-#define MAX_INV_DISTANCE 3.0    // ... from infinity to 0.33 m
+#define DEPTH_STEPS 17          // candidate stitch distances, evenly spaced in 1 / distance ...
+#define MAX_INV_DISTANCE 4.0    // ... from infinity to 0.25 m (ground closer than the closest one is found far away)
 #define DEPTH_SIGMA_DEG 12.0    // the match of each candidate is pooled over this much of the seam
 #define DEPTH_PRIOR 0.02        // cost per 1/m away from DEFAULT_INV_DISTANCE: keeps flat areas put and frames steady
 #define DEFAULT_INV_DISTANCE 0.5

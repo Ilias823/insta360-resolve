@@ -28,7 +28,7 @@ enum LensSlot
 // Size of the per-frame seam table; SEAM_BINS in the shader source in MetalKernel.mm.
 const int kSeamBins = 64;
 // Seam columns times candidate distances; SEAM_COLUMNS * DEPTH_STEPS in the shader source.
-const int kSeamCosts = 256 * 13;
+const int kSeamCosts = 256 * 17;
 
 // Parameters for the Metal kernel. Only 4-byte fields, so the layout is identical to the
 // struct of the same name in the shader source in MetalKernel.mm.
